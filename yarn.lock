@@ -4678,10 +4678,10 @@ karma@^6.4.4:
     ua-parser-js "^0.7.30"
     yargs "^16.1.1"
 
-khiops-visualization@^11.17.3:
-  version "11.17.3"
-  resolved "https://registry.yarnpkg.com/khiops-visualization/-/khiops-visualization-11.17.3.tgz#11a1ea0dd257f74d936bf84858a12758a755f94c"
-  integrity sha512-LcgG1Ob72cfTj64mlFrQiVFxaAM2aAhD5nfP5na/uYso1H29ZtcaoFxjZ/ZTpNMOuFZz8gcbqXZb/FL+uTgb2Q==
+khiops-visualization@^11.17.4:
+  version "11.17.4"
+  resolved "https://registry.yarnpkg.com/khiops-visualization/-/khiops-visualization-11.17.4.tgz#1499930d727a60501fadce67bc68beb8f74efbfc"
+  integrity sha512-LvVpkCwOIDPEAix3nBe63XGD7Mxk5Tp35+uheb32zckeMd1AU03AcVRHzIHJhoqwLYtVQRT5VVjiFvSLnGU4LA==
 
 kind-of@^6.0.2:
   version "6.0.3"
